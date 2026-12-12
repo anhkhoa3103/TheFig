@@ -1,0 +1,1573 @@
+{
+  "slug": "the-fig",
+  "name": "The Fig Cafe",
+  "tagline": {
+    "vi": "Một ốc đảo xanh, chậm rãi giữa lòng Quận 7",
+    "en": "A slow, green oasis in the heart of District 7",
+    "ko": "7군 한가운데의 느리고 푸른 오아시스"
+  },
+  "story": {
+    "vi": "Hai tầng lá xanh, ánh đèn vàng và tiếng nước chảy. Một chỗ để ngồi lâu hơn dự định.",
+    "en": "Two floors of greenery, warm lamplight and running water. A place to stay longer than you planned."
+  },
+  "address": {
+    "vi": "7A Nguyễn Bính, Tân Phong, Quận 7, TP.HCM",
+    "en": "7A Nguyen Binh, Tan Phong, District 7, Ho Chi Minh City"
+  },
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Fig%20Cafe%2C%207A%20Nguy%E1%BB%85n%20B%C3%ADnh%2C%20T%C3%A2n%20Phong%2C%20Qu%E1%BA%ADn%207",
+  "mapsEmbedUrl": "https://www.google.com/maps?q=The%20Fig%20Cafe%2C%207A%20Nguy%E1%BB%85n%20B%C3%ADnh%2C%20T%C3%A2n%20Phong%2C%20Qu%E1%BA%ADn%207&output=embed",
+  "phone": "0900000000",
+  "facebookUrl": "https://www.facebook.com/TheFIGcafePMH/",
+  "instagramUrl": "https://www.instagram.com/thefig.cafe/",
+  "email": "thefigcafevn@gmail.com",
+  "printMenuUrl": "https://heyzine.com/flip-book/da122a4feb.html",
+  "menuBook": {
+    "pages": [
+      "menupage-01",
+      "menupage-02",
+      "menupage-03",
+      "menupage-04",
+      "menupage-05",
+      "menupage-06",
+      "menupage-07",
+      "menupage-08",
+      "menupage-09",
+      "menupage-10",
+      "menupage-11",
+      "menupage-12",
+      "menupage-13",
+      "menupage-14",
+      "menupage-15",
+      "menupage-16"
+    ],
+    "ratio": "607 / 862"
+  },
+  "musicUrl": "/audio/the-fig.mp3",
+  "hero": {
+    "image": "hero",
+    "alt": {
+      "vi": "Khu ngồi ngoài trời của The Fig dưới tán cây xanh, ghế gỗ và cửa kính",
+      "en": "The Fig's outdoor seating under the trees, with wooden chairs and glass walls",
+      "ko": "나무 그늘 아래 나무 의자와 유리창이 있는 더 피그의 야외 좌석"
+    }
+  },
+  "seo": {
+    "title": {
+      "vi": "The Fig Cafe – Ốc đảo xanh ở Quận 7",
+      "en": "The Fig Cafe – A green oasis in District 7",
+      "ko": "The Fig Cafe – 7군의 초록 오아시스"
+    },
+    "description": {
+      "vi": "Quán cà phê hai tầng nhiều cây xanh, đèn vàng ấm và tiếng nước chảy tại 7A Nguyễn Bính, Quận 7. Mở cửa 7:30 – 22:30 mỗi ngày.",
+      "en": "A two-storey café full of plants, warm light and running water at 7A Nguyen Binh, District 7. Open daily 7:30 – 22:30.",
+      "ko": "7군 7A Nguyen Binh에 위치한 식물 가득한 2층 카페. 매일 7:30 – 22:30 영업."
+    },
+    "ogImage": "/og-image.jpg"
+  },
+  "openingHours": [
+    {
+      "dayOfWeek": 0,
+      "open": "07:30",
+      "close": "22:30"
+    },
+    {
+      "dayOfWeek": 1,
+      "open": "07:30",
+      "close": "22:30"
+    },
+    {
+      "dayOfWeek": 2,
+      "open": "07:30",
+      "close": "22:30"
+    },
+    {
+      "dayOfWeek": 3,
+      "open": "07:30",
+      "close": "22:30"
+    },
+    {
+      "dayOfWeek": 4,
+      "open": "07:30",
+      "close": "22:30"
+    },
+    {
+      "dayOfWeek": 5,
+      "open": "07:30",
+      "close": "22:30"
+    },
+    {
+      "dayOfWeek": 6,
+      "open": "07:30",
+      "close": "22:30"
+    }
+  ],
+  "experienceCards": [
+    {
+      "key": "workspace",
+      "title": {
+        "vi": "Làm việc",
+        "en": "Workspace",
+        "ko": "작업 공간"
+      },
+      "line": {
+        "vi": "Phòng yên tĩnh trên tầng hai.",
+        "en": "Quiet rooms upstairs.",
+        "ko": "2층의 조용한 방."
+      },
+      "image": "experience-workspace",
+      "icons": [
+        "wifi",
+        "power"
+      ]
+    },
+    {
+      "key": "drinks",
+      "title": {
+        "vi": "Đồ uống",
+        "en": "Drinks",
+        "ko": "음료"
+      },
+      "line": {
+        "vi": "Cà phê, trà và những ly mát lành.",
+        "en": "Coffee, tea and something cool.",
+        "ko": "커피, 차, 그리고 시원한 한 잔."
+      },
+      "image": "experience-drinks",
+      "menuCategoryId": "ca-phe-tra"
+    },
+    {
+      "key": "foods",
+      "title": {
+        "vi": "Món ăn",
+        "en": "Food",
+        "ko": "음식"
+      },
+      "line": {
+        "vi": "Món Việt quen thuộc và món chay.",
+        "en": "Vietnamese classics and vegetarian plates.",
+        "ko": "베트남 가정식과 채식 메뉴."
+      },
+      "image": "experience-foods",
+      "menuCategoryId": "mon-chinh"
+    }
+  ],
+  "menuCategories": [
+    {
+      "id": "ca-phe-tra",
+      "name": {
+        "vi": "Cà phê & trà",
+        "en": "Coffee & tea",
+        "ko": "커피 & 차"
+      },
+      "order": 1,
+      "page": 11,
+      "items": [
+        {
+          "id": "pumpkin-latte",
+          "name": {
+            "vi": "Pumpkin latte",
+            "en": "Pumpkin latte",
+            "ko": "펌킨 라떼"
+          },
+          "description": {
+            "vi": "Một chút bí đỏ, hòa quyện cùng espresso, vừa đủ để mùa thu chậm lại, mùa thu thật chill bên những người thương!",
+            "en": "A touch of pumpkin blended with espresso—just enough to slow down the pace of autumn, making for a truly chill season spent with those you hold dear!",
+            "ko": "에스프레소에 은은한 호박 향을 더해 가을의 여유를 만끽하고, 사랑하는 사람들과 함께 진정으로 편안한 가을을 보내세요!"
+          },
+          "price": 0,
+          "image": "menu-pumpkin-latte",
+          "tags": [
+            "new"
+          ],
+          "available": true
+        },
+        {
+          "id": "plum-soda",
+          "name": {
+            "vi": "Soda mận",
+            "en": "Plum soda",
+            "ko": "자두 소다"
+          },
+          "description": {
+            "vi": "Cân bằng thời tiết sáng nắng chiều mưa",
+            "en": "Balancing weather patterns: sunny mornings and rainy afternoons",
+            "ko": "날씨의 균형: 맑은 아침과 비 오는 오후."
+          },
+          "price": 0,
+          "image": "menu-plum-soda",
+          "tags": [
+            "new"
+          ],
+          "available": true
+        },
+        {
+          "id": "tra-man-xi-muoi",
+          "name": {
+            "vi": "Trà mận xí muội",
+            "en": "Salted plum tea",
+            "ko": "솔티드 자두차"
+          },
+          "price": 0,
+          "tags": [
+            "new"
+          ],
+          "available": true
+        },
+        {
+          "id": "ca-phe-den",
+          "name": {
+            "vi": "Cà phê đen",
+            "en": "Vietnamese black coffee",
+            "ko": "베트남 블랙커피"
+          },
+          "price": 47000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ca-phe-sua",
+          "name": {
+            "vi": "Cà phê sữa",
+            "en": "Vietnamese coffee with condensed milk",
+            "ko": "연유 커피"
+          },
+          "price": 59000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "bac-xiu",
+          "name": {
+            "vi": "Bạc xỉu",
+            "en": "Coffee with milk",
+            "ko": "박씨우 (밀크 커피)"
+          },
+          "price": 59000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "americano",
+          "name": {
+            "vi": "Americano",
+            "en": "Americano",
+            "ko": "아메리카노"
+          },
+          "price": 59000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "espresso",
+          "name": {
+            "vi": "Espresso",
+            "en": "Espresso",
+            "ko": "에스프레소"
+          },
+          "price": 47000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "cappuccino",
+          "name": {
+            "vi": "Cappuccino",
+            "en": "Cappuccino",
+            "ko": "카푸치노"
+          },
+          "price": 72000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "latte",
+          "name": {
+            "vi": "Latte",
+            "en": "Latte",
+            "ko": "라떼"
+          },
+          "price": 72000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "coffee-muoi",
+          "name": {
+            "vi": "Cà phê muối",
+            "en": "Salted cream coffee",
+            "ko": "소금 크림 커피"
+          },
+          "price": 72000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "cafe-dua",
+          "name": {
+            "vi": "Cà phê dừa",
+            "en": "Coconut coffee",
+            "ko": "코코넛 커피"
+          },
+          "price": 72000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-sen-vang",
+          "name": {
+            "vi": "Trà sen vàng",
+            "en": "Golden lotus tea",
+            "ko": "황금 연꽃차"
+          },
+          "price": 72000,
+          "image": "menu-tra-sen-vang",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-trai-cay",
+          "name": {
+            "vi": "Trà trái cây",
+            "en": "Fruit tea",
+            "ko": "과일차"
+          },
+          "price": 72000,
+          "image": "menu-tra-trai-cay",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-cam-que-dao",
+          "name": {
+            "vi": "Trà cam quế đào",
+            "en": "Orange, cinnamon & peach tea",
+            "ko": "오렌지 시나몬 복숭아차"
+          },
+          "price": 72000,
+          "image": "menu-tra-cam-que-dao",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-hibiscus",
+          "name": {
+            "vi": "Trà hibiscus",
+            "en": "Hibiscus tea",
+            "ko": "히비스커스 차"
+          },
+          "price": 72000,
+          "image": "menu-tra-hibiscus",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-gung",
+          "name": {
+            "vi": "Trà gừng",
+            "en": "Ginger tea",
+            "ko": "생강차"
+          },
+          "price": 58000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-gao-lut-vo-buoi",
+          "name": {
+            "vi": "Trà gạo lứt & vỏ bưởi",
+            "en": "Brown rice & pomelo peel tea",
+            "ko": "현미 자몽껍질차"
+          },
+          "price": 63000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "tra-mo",
+          "name": {
+            "vi": "Trà mơ",
+            "en": "Apricot tea",
+            "ko": "살구차"
+          },
+          "price": 77000,
+          "image": "menu-tra-mo",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "soda-mo",
+          "name": {
+            "vi": "Soda mơ",
+            "en": "Apricot soda",
+            "ko": "살구 소다"
+          },
+          "price": 77000,
+          "image": "menu-soda-mo",
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "sinh-to-da-xay",
+      "name": {
+        "vi": "Sinh tố & đá xay",
+        "en": "Smoothies & ice blends",
+        "ko": "스무디 & 아이스 블렌드"
+      },
+      "order": 2,
+      "page": 14,
+      "items": [
+        {
+          "id": "bo-gia-dua-non",
+          "name": {
+            "vi": "Bơ già dừa non",
+            "en": "Avocado & young coconut smoothie",
+            "ko": "아보카도 & 어린 코코넛 스무디"
+          },
+          "description": {
+            "vi": "Từ bơ chín già tuyển chọn và dừa non tươi, xay nhuyễn mịn màng, mang đến hương vị béo thơm, thanh mát.",
+            "en": "Made from carefully selected, fully ripened avocados and fresh young coconut, blended into a smooth, creamy purée that offers a rich, fragrant, and refreshing flavor.",
+            "ko": "엄선된 잘 익은 아보카도와 신선한 어린 코코넛을 갈아 부드러운 페이스트로 만들어 풍부하고 향긋하며 상쾌한 맛을 선사합니다."
+          },
+          "price": 0,
+          "image": "menu-bo-gia-dua-non",
+          "tags": [
+            "new"
+          ],
+          "available": true
+        },
+        {
+          "id": "the-fig-smoothies",
+          "name": {
+            "vi": "The Fig Smoothies",
+            "en": "The Fig Smoothies",
+            "ko": "더 피그 스무디"
+          },
+          "description": {
+            "vi": "Sữa chua, chuối & sữa đậu nành",
+            "en": "Yoghurt, banana & soy milk",
+            "ko": "요거트, 바나나, 두유"
+          },
+          "price": 77000,
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "sinh-to-chanh",
+          "name": {
+            "vi": "Sinh tố chanh",
+            "en": "Lemon smoothie",
+            "ko": "레몬 스무디"
+          },
+          "price": 77000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "sinh-to-bo",
+          "name": {
+            "vi": "Sinh tố bơ",
+            "en": "Avocado smoothie",
+            "ko": "아보카도 스무디"
+          },
+          "price": 77000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "sinh-to-xoai",
+          "name": {
+            "vi": "Sinh tố xoài",
+            "en": "Mango smoothie",
+            "ko": "망고 스무디"
+          },
+          "price": 77000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "sinh-to-chuoi-dau",
+          "name": {
+            "vi": "Sinh tố chuối dâu",
+            "en": "Banana strawberry smoothie",
+            "ko": "바나나 딸기 스무디"
+          },
+          "price": 77000,
+          "image": "menu-sinh-to-chuoi-dau",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "sinh-to-bo-espresso",
+          "name": {
+            "vi": "Sinh tố bơ espresso",
+            "en": "Avocado espresso smoothie",
+            "ko": "아보카도 에스프레소 스무디"
+          },
+          "price": 77000,
+          "image": "menu-sinh-to-bo-espresso",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "matcha-the-fig",
+          "name": {
+            "vi": "Matcha The Fig",
+            "en": "Matcha The Fig",
+            "ko": "말차 더 피그"
+          },
+          "price": 77000,
+          "image": "menu-matcha-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "chocolate-da-xay",
+          "name": {
+            "vi": "Chocolate đá xay",
+            "en": "Chocolate ice blend",
+            "ko": "초콜릿 아이스 블렌드"
+          },
+          "price": 77000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "cacao-phu-kem",
+          "name": {
+            "vi": "Cacao phủ kem",
+            "en": "Cocoa ice blend with cream",
+            "ko": "크림 코코아 아이스 블렌드"
+          },
+          "price": 77000,
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "nuoc-ep-sua-chua",
+      "name": {
+        "vi": "Nước ép, sữa chua & giải khát",
+        "en": "Juices, yoghurt & refreshments",
+        "ko": "주스, 요거트 & 음료"
+      },
+      "order": 3,
+      "page": 15,
+      "items": [
+        {
+          "id": "ep-dua",
+          "name": {
+            "vi": "Nước ép dứa",
+            "en": "Pineapple juice",
+            "ko": "파인애플 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ep-tao",
+          "name": {
+            "vi": "Nước ép táo",
+            "en": "Apple juice",
+            "ko": "사과 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ep-dua-hau",
+          "name": {
+            "vi": "Nước ép dưa hấu",
+            "en": "Watermelon juice",
+            "ko": "수박 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ep-chanh",
+          "name": {
+            "vi": "Nước chanh",
+            "en": "Lemon juice",
+            "ko": "레몬 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ep-dau-tay",
+          "name": {
+            "vi": "Nước ép dâu tây",
+            "en": "Strawberry juice",
+            "ko": "딸기 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ep-cam",
+          "name": {
+            "vi": "Nước cam tươi",
+            "en": "Fresh orange juice",
+            "ko": "생오렌지 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ep-ca-rot",
+          "name": {
+            "vi": "Nước ép cà rốt",
+            "en": "Carrot juice",
+            "ko": "당근 주스"
+          },
+          "price": 67000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "sua-chua-trai-cay",
+          "name": {
+            "vi": "Sữa chua trái cây",
+            "en": "Yoghurt with fresh fruits",
+            "ko": "과일 요거트"
+          },
+          "price": 77000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "sua-chua-xoai",
+          "name": {
+            "vi": "Sữa chua đá xay phủ xoài",
+            "en": "Blended yoghurt with mango",
+            "ko": "망고 요거트 스무디"
+          },
+          "price": 77000,
+          "image": "menu-sua-chua-xoai",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "suong-sao-dau-nanh",
+          "name": {
+            "vi": "Sương sáo đậu nành",
+            "en": "Grass jelly with soy milk",
+            "ko": "두유 선초묵"
+          },
+          "price": 68000,
+          "image": "menu-suong-sao-dau-nanh",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "rau-ma-tran-chau",
+          "name": {
+            "vi": "Rau má jelly trân châu",
+            "en": "Pennywort jelly with tapioca pearls",
+            "ko": "병풀 젤리 & 타피오카"
+          },
+          "price": 68000,
+          "image": "menu-rau-ma-tran-chau",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "dua-tuoi",
+          "name": {
+            "vi": "Dừa tươi",
+            "en": "Fresh coconut",
+            "ko": "생코코넛"
+          },
+          "price": 48000,
+          "image": "menu-dua-tuoi",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "pepsi",
+          "name": {
+            "vi": "Pepsi",
+            "en": "Pepsi",
+            "ko": "펩시"
+          },
+          "price": 42000,
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "aquafina",
+          "name": {
+            "vi": "Aquafina",
+            "en": "Aquafina",
+            "ko": "아쿠아피나 생수"
+          },
+          "price": 20000,
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "kem",
+      "name": {
+        "vi": "Kem",
+        "en": "Ice cream",
+        "ko": "아이스크림"
+      },
+      "order": 4,
+      "page": 13,
+      "items": [
+        {
+          "id": "kem-the-fig",
+          "name": {
+            "vi": "Kem The Fig",
+            "en": "Ice cream The Fig",
+            "ko": "아이스크림 더 피그"
+          },
+          "description": {
+            "vi": "Kem trà xanh & vani, ngũ cốc giòn",
+            "en": "Green tea & vanilla ice cream with crispy cornflakes",
+            "ko": "녹차 & 바닐라 아이스크림, 바삭한 콘플레이크"
+          },
+          "price": 79000,
+          "image": "menu-kem-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "kem-trai-cay",
+          "name": {
+            "vi": "Kem trái cây",
+            "en": "Fruit ice cream",
+            "ko": "과일 아이스크림"
+          },
+          "price": 79000,
+          "image": "menu-kem-trai-cay",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "kem-cafe-sua-tuoi",
+          "name": {
+            "vi": "Kem cà phê sữa tươi đá xay",
+            "en": "Blended coffee ice cream with fresh milk",
+            "ko": "커피 아이스크림 우유 블렌드"
+          },
+          "price": 79000,
+          "image": "menu-kem-cafe-sua-tuoi",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "kem-dua-socola",
+          "name": {
+            "vi": "Kem dừa socola đá xay",
+            "en": "Blended coconut chocolate ice cream",
+            "ko": "코코넛 초콜릿 아이스 블렌드"
+          },
+          "price": 79000,
+          "image": "menu-kem-dua-socola",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "kem-vani-xoi-xoai",
+          "name": {
+            "vi": "Kem vani xôi xoài",
+            "en": "Vanilla ice cream with mango sticky rice",
+            "ko": "바닐라 아이스크림 & 망고 찹쌀밥"
+          },
+          "price": 79000,
+          "image": "menu-kem-vani-xoi-xoai",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "kem-tu-chon-1",
+          "name": {
+            "vi": "Kem tự chọn – 1 viên",
+            "en": "Ice cream of your choice – 1 scoop",
+            "ko": "선택 아이스크림 1스쿱"
+          },
+          "description": {
+            "vi": "Vani, socola, trà xanh, dừa, cà phê",
+            "en": "Vanilla, chocolate, green tea, coconut, coffee",
+            "ko": "바닐라, 초콜릿, 녹차, 코코넛, 커피"
+          },
+          "price": 35000,
+          "image": "menu-kem-tu-chon-1",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "kem-tu-chon-2",
+          "name": {
+            "vi": "Kem tự chọn – 2 viên",
+            "en": "Ice cream of your choice – 2 scoops",
+            "ko": "선택 아이스크림 2스쿱"
+          },
+          "description": {
+            "vi": "Vani, socola, trà xanh, dừa, cà phê",
+            "en": "Vanilla, chocolate, green tea, coconut, coffee",
+            "ko": "바닐라, 초콜릿, 녹차, 코코넛, 커피"
+          },
+          "price": 65000,
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "bua-sang",
+      "name": {
+        "vi": "Bữa sáng",
+        "en": "Breakfast",
+        "ko": "아침 식사"
+      },
+      "order": 5,
+      "page": 2,
+      "note": {
+        "vi": "Phục vụ 7:30 – 10:00, chỉ 3 món",
+        "en": "Served 7:30 – 10:00, three dishes only",
+        "ko": "7:30 – 10:00, 3가지 메뉴만 제공"
+      },
+      "items": [
+        {
+          "id": "banh-mi-the-fig",
+          "name": {
+            "vi": "Bánh mì The Fig",
+            "en": "Bánh mì The Fig",
+            "ko": "반미 더 피그"
+          },
+          "price": 98000,
+          "image": "menu-banh-mi-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "bo-kho",
+          "name": {
+            "vi": "Bò kho",
+            "en": "Slow-cooked beef stew",
+            "ko": "베트남식 소고기 스튜 (보코)"
+          },
+          "price": 127000,
+          "image": "menu-bo-kho",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "hu-tieu-suon-ham-tieu",
+          "name": {
+            "vi": "Hủ tiếu sườn hầm tiêu",
+            "en": "Pepper pork rib noodle soup",
+            "ko": "후추 돼지갈비 쌀국수"
+          },
+          "price": 127000,
+          "image": "menu-hu-tieu-suon-ham-tieu",
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "bua-trua",
+      "name": {
+        "vi": "Cơm trưa The Fig",
+        "en": "The Fig lunch set",
+        "ko": "더 피그 점심 세트"
+      },
+      "order": 6,
+      "page": 7,
+      "note": {
+        "vi": "Thứ Hai – Thứ Sáu, 11:00 – 13:00. Mỗi ngày một món.",
+        "en": "Monday – Friday, 11:00 – 13:00. One dish each day.",
+        "ko": "월–금 11:00 – 13:00, 요일별 메뉴"
+      },
+      "items": [
+        {
+          "id": "trua-thu-2",
+          "name": {
+            "vi": "Thịt heo kho tiêu xanh",
+            "en": "Braised pork with green peppercorns",
+            "ko": "풋후추 돼지고기 조림"
+          },
+          "price": 117000,
+          "image": "menu-trua-thu-2",
+          "tags": [],
+          "available": true,
+          "dayOfWeek": 1
+        },
+        {
+          "id": "trua-thu-3",
+          "name": {
+            "vi": "Cá diêu hồng chiên",
+            "en": "Deep-fried red tilapia",
+            "ko": "붉은 틸라피아 튀김"
+          },
+          "price": 117000,
+          "image": "menu-trua-thu-3",
+          "tags": [],
+          "available": true,
+          "dayOfWeek": 2
+        },
+        {
+          "id": "trua-thu-4",
+          "name": {
+            "vi": "Phi lê bò xào bông thiên lý",
+            "en": "Stir-fried beef fillet with tonkin jasmine flowers",
+            "ko": "소고기 안심과 천리향꽃 볶음"
+          },
+          "price": 117000,
+          "image": "menu-trua-thu-4",
+          "tags": [],
+          "available": true,
+          "dayOfWeek": 3
+        },
+        {
+          "id": "trua-thu-5",
+          "name": {
+            "vi": "Tôm Bến Tre rim nước cốt dừa",
+            "en": "Ben Tre shrimp braised in coconut milk",
+            "ko": "벤째 새우 코코넛 밀크 조림"
+          },
+          "price": 117000,
+          "image": "menu-trua-thu-5",
+          "tags": [],
+          "available": true,
+          "dayOfWeek": 4
+        },
+        {
+          "id": "trua-thu-6",
+          "name": {
+            "vi": "Đùi gà sốt nấm đông cô",
+            "en": "Chicken drumstick with shiitake sauce",
+            "ko": "표고버섯 소스 닭다리"
+          },
+          "price": 117000,
+          "image": "menu-trua-thu-6",
+          "tags": [],
+          "available": true,
+          "dayOfWeek": 5
+        }
+      ]
+    },
+    {
+      "id": "mon-chinh",
+      "name": {
+        "vi": "Cơm, bún & mì",
+        "en": "Rice, noodles & pasta",
+        "ko": "밥, 쌀국수 & 면"
+      },
+      "order": 7,
+      "page": 4,
+      "items": [
+        {
+          "id": "com-ga-xe-the-fig",
+          "name": {
+            "vi": "Cơm gà xé The Fig",
+            "en": "Rice with shredded chicken",
+            "ko": "더 피그 닭고기 덮밥"
+          },
+          "price": 170000,
+          "image": "menu-com-ga-xe-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "com-suon-nuong",
+          "name": {
+            "vi": "Cơm sườn nướng",
+            "en": "Grilled pork ribs with rice",
+            "ko": "돼지갈비 구이 덮밥"
+          },
+          "price": 177000,
+          "image": "menu-com-suon-nuong",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "xoi-the-fig",
+          "name": {
+            "vi": "Xôi The Fig",
+            "en": "Sticky rice with BBQ pork",
+            "ko": "더 피그 찹쌀밥 (바비큐 돼지고기)"
+          },
+          "price": 127000,
+          "image": "menu-xoi-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "com-chien-ca-man",
+          "name": {
+            "vi": "Cơm chiên cá mặn",
+            "en": "Fried rice with salted fish",
+            "ko": "짠 생선 볶음밥"
+          },
+          "price": 127000,
+          "image": "menu-com-chien-ca-man",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "com-chay-kho-quet",
+          "name": {
+            "vi": "Cơm cháy kho quẹt tôm thịt",
+            "en": "Crispy rice with shrimp & pork dipping sauce",
+            "ko": "누룽지와 새우 돼지고기 소스"
+          },
+          "price": 127000,
+          "image": "menu-com-chay-kho-quet",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "phi-le-ca-dieu-hong",
+          "name": {
+            "vi": "Phi lê cá diêu hồng",
+            "en": "Fried red tilapia fillet",
+            "ko": "붉은 틸라피아 필레 튀김"
+          },
+          "price": 127000,
+          "image": "menu-phi-le-ca-dieu-hong",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "com-chien-canh-ga",
+          "name": {
+            "vi": "Cơm chiên cánh gà",
+            "en": "Fried rice with chicken wings",
+            "ko": "닭날개 볶음밥"
+          },
+          "price": 127000,
+          "image": "menu-com-chien-canh-ga",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "com-ca-ri-dui-ga",
+          "name": {
+            "vi": "Cơm cà ri đùi gà",
+            "en": "Chicken drumstick curry rice",
+            "ko": "닭다리 카레 덮밥"
+          },
+          "price": 127000,
+          "image": "menu-com-ca-ri-dui-ga",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ca-hu-kho-to",
+          "name": {
+            "vi": "Cá hú kho tộ",
+            "en": "Caramelised catfish in clay pot",
+            "ko": "뚝배기 메기 조림"
+          },
+          "price": 127000,
+          "image": "menu-ca-hu-kho-to",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "ca-hu-nau-chua",
+          "name": {
+            "vi": "Cá hú nấu chua",
+            "en": "Sour catfish soup with rice",
+            "ko": "새콤한 메기 수프와 밥"
+          },
+          "price": 127000,
+          "image": "menu-ca-hu-nau-chua",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "mi-y-bo-bam",
+          "name": {
+            "vi": "Mì Ý bò bằm",
+            "en": "Beef spaghetti",
+            "ko": "소고기 스파게티"
+          },
+          "price": 127000,
+          "image": "menu-mi-y-bo-bam",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "hu-tieu-the-fig",
+          "name": {
+            "vi": "Hủ tiếu The Fig",
+            "en": "The Fig dry noodles",
+            "ko": "더 피그 비빔 쌀국수"
+          },
+          "price": 127000,
+          "image": "menu-hu-tieu-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "bun-thit-nuong-cha-gio",
+          "name": {
+            "vi": "Bún thịt nướng chả giò",
+            "en": "Grilled pork vermicelli with spring rolls",
+            "ko": "숯불 돼지고기 쌀국수 & 짜조"
+          },
+          "price": 127000,
+          "image": "menu-bun-thit-nuong-cha-gio",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "bun-thai",
+          "name": {
+            "vi": "Bún Thái",
+            "en": "Thai-style spicy seafood noodle soup",
+            "ko": "태국식 매운 해산물 쌀국수"
+          },
+          "price": 127000,
+          "image": "menu-bun-thai",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "bun-heo-nuong-sa",
+          "name": {
+            "vi": "Bún thịt heo nướng sả",
+            "en": "Lemongrass grilled pork vermicelli",
+            "ko": "레몬그라스 돼지고기 구이 쌀국수"
+          },
+          "price": 127000,
+          "image": "menu-bun-heo-nuong-sa",
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "an-nhe",
+      "name": {
+        "vi": "Ăn nhẹ",
+        "en": "Light bites",
+        "ko": "가벼운 요리"
+      },
+      "order": 8,
+      "page": 3,
+      "items": [
+        {
+          "id": "cha-gio-the-fig",
+          "name": {
+            "vi": "Chả giò The Fig",
+            "en": "The Fig spring rolls",
+            "ko": "더 피그 짜조 (튀김 스프링롤)"
+          },
+          "price": 117000,
+          "image": "menu-cha-gio-the-fig",
+          "tags": [
+            "signature"
+          ],
+          "available": true
+        },
+        {
+          "id": "goi-cuon-tom-thit",
+          "name": {
+            "vi": "Gỏi cuốn tôm thịt",
+            "en": "Fresh rice paper rolls with shrimp & pork",
+            "ko": "새우 돼지고기 월남쌈"
+          },
+          "price": 117000,
+          "image": "menu-goi-cuon-tom-thit",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "hoanh-thanh-chien",
+          "name": {
+            "vi": "Hoành thánh chiên",
+            "en": "Fried wontons",
+            "ko": "튀김 완탕"
+          },
+          "price": 117000,
+          "image": "menu-hoanh-thanh-chien",
+          "tags": [],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "chay",
+      "name": {
+        "vi": "Món chay",
+        "en": "Vegetarian",
+        "ko": "채식"
+      },
+      "order": 9,
+      "page": 8,
+      "items": [
+        {
+          "id": "goi-cuon-chay-the-fig",
+          "name": {
+            "vi": "Gỏi cuốn chay The Fig",
+            "en": "Fresh veggie rolls in brown rice paper",
+            "ko": "더 피그 채식 월남쌈 (현미 라이스페이퍼)"
+          },
+          "price": 117000,
+          "image": "menu-goi-cuon-chay-the-fig",
+          "tags": [
+            "signature",
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "cha-gio-chay",
+          "name": {
+            "vi": "Chả giò chay",
+            "en": "Vegan crispy spring rolls",
+            "ko": "비건 짜조"
+          },
+          "price": 117000,
+          "image": "menu-cha-gio-chay",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "mi-xao-chay",
+          "name": {
+            "vi": "Mì xào chay",
+            "en": "Vegetarian stir-fried noodles",
+            "ko": "채식 볶음면"
+          },
+          "price": 117000,
+          "image": "menu-mi-xao-chay",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "com-tho-ca-ri-chay",
+          "name": {
+            "vi": "Cơm thố cà ri chay",
+            "en": "Vegetarian curry rice in clay pot",
+            "ko": "뚝배기 채식 카레밥"
+          },
+          "price": 117000,
+          "image": "menu-com-tho-ca-ri-chay",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "ca-ri-chay",
+          "name": {
+            "vi": "Cà ri chay",
+            "en": "Vegetarian curry",
+            "ko": "채식 카레"
+          },
+          "description": {
+            "vi": "Ăn kèm cơm, bún hoặc bánh mì tuỳ chọn",
+            "en": "Served with rice, vermicelli or bread",
+            "ko": "밥, 쌀국수 또는 빵 중 선택"
+          },
+          "price": 117000,
+          "image": "menu-ca-ri-chay",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "bun-hu-tieu-chay",
+          "name": {
+            "vi": "Bún / hủ tiếu chay",
+            "en": "Vegan rice noodle soup",
+            "ko": "비건 쌀국수"
+          },
+          "price": 117000,
+          "image": "menu-bun-hu-tieu-chay",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "dau-hu-kho-nam",
+          "name": {
+            "vi": "Đậu hũ kho nấm",
+            "en": "Braised tofu with mushrooms",
+            "ko": "버섯 두부 조림"
+          },
+          "price": 117000,
+          "image": "menu-dau-hu-kho-nam",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        },
+        {
+          "id": "dau-hu-hoang-ha",
+          "name": {
+            "vi": "Đậu hũ Hoàng Hà",
+            "en": "Hoang Ha tofu set",
+            "ko": "호앙하 두부 세트"
+          },
+          "price": 117000,
+          "image": "menu-dau-hu-hoang-ha",
+          "tags": [
+            "vegetarian"
+          ],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "trang-mieng",
+      "name": {
+        "vi": "Tráng miệng",
+        "en": "Desserts",
+        "ko": "디저트"
+      },
+      "order": 10,
+      "page": 10,
+      "items": [
+        {
+          "id": "che-me-den",
+          "name": {
+            "vi": "Chè mè đen",
+            "en": "Black sesame sweet soup",
+            "ko": "흑임자 단팥죽"
+          },
+          "price": 57000,
+          "image": "menu-che-me-den",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "che-hat-sen-suong-sao",
+          "name": {
+            "vi": "Chè hạt sen sương sáo",
+            "en": "Lotus seed sweet soup with grass jelly",
+            "ko": "연자 선초묵 디저트"
+          },
+          "price": 57000,
+          "image": "menu-che-hat-sen-suong-sao",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "rau-cau-tra-lai-dao",
+          "name": {
+            "vi": "Rau câu trà lài & đào",
+            "en": "Jasmine tea jelly with peach",
+            "ko": "재스민차 복숭아 젤리"
+          },
+          "price": 57000,
+          "image": "menu-rau-cau-tra-lai-dao",
+          "tags": [],
+          "available": true
+        },
+        {
+          "id": "summer-cake",
+          "name": {
+            "vi": "Summer cake",
+            "en": "Summer cake",
+            "ko": "서머 케이크 (쫀득한 찹쌀 경단)"
+          },
+          "description": {
+            "vi": "Bánh trôi nhân đường thốt nốt, dừa nạo",
+            "en": "Chewy rice dumplings with palm sugar and fresh coconut",
+            "ko": "야자설탕 찹쌀 경단과 코코넛"
+          },
+          "price": 57000,
+          "image": "menu-summer-cake",
+          "tags": [],
+          "available": true
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "src": "space-ground-1",
+      "area": "ground",
+      "order": 1,
+      "alt": {
+        "vi": "Quầy pha chế với ô cửa kính nhìn ra cây xanh",
+        "en": "The coffee bar with windows onto the greenery",
+        "ko": "초록이 보이는 창가의 커피 바"
+      }
+    },
+    {
+      "id": "g2",
+      "src": "space-ground-2",
+      "area": "ground",
+      "order": 2,
+      "alt": {
+        "vi": "Góc làm việc ấm áp dưới ánh đèn vàng",
+        "en": "A warm corner to work under golden lamps",
+        "ko": "따뜻한 조명 아래 작업 공간"
+      }
+    },
+    {
+      "id": "g3",
+      "src": "space-ground-3",
+      "area": "ground",
+      "order": 3,
+      "alt": {
+        "vi": "Mặt tiền The Fig Cafe giữa những tán cây",
+        "en": "The Fig Cafe's façade among the trees",
+        "ko": "나무 사이 더 피그 카페의 외관"
+      }
+    },
+    {
+      "id": "u1",
+      "src": "space-upstairs-1",
+      "area": "upstairs",
+      "order": 1,
+      "alt": {
+        "vi": "Tầng trên rộng rãi, bàn gỗ dài và nắng chiều",
+        "en": "The airy upstairs with a long wooden table and afternoon light",
+        "ko": "긴 원목 테이블과 오후 햇살이 있는 2층"
+      }
+    },
+    {
+      "id": "u2",
+      "src": "space-upstairs-2",
+      "area": "upstairs",
+      "order": 2,
+      "alt": {
+        "vi": "Bàn nhỏ yên tĩnh dưới đèn treo tầng trên",
+        "en": "A quiet small table under pendant lamps upstairs",
+        "ko": "2층 펜던트 조명 아래 조용한 테이블"
+      }
+    },
+    {
+      "id": "u3",
+      "src": "space-upstairs-3",
+      "area": "upstairs",
+      "order": 3,
+      "alt": {
+        "vi": "Bàn đôi cạnh cửa sổ, ghế trong suốt",
+        "en": "A table for two by the window with clear chairs",
+        "ko": "투명 의자가 있는 창가 2인석"
+      }
+    },
+    {
+      "id": "u4",
+      "src": "space-upstairs-4",
+      "area": "upstairs",
+      "order": 4,
+      "alt": {
+        "vi": "Góc sofa yên tĩnh trên tầng hai",
+        "en": "A quiet sofa corner on the second floor",
+        "ko": "2층의 조용한 소파 공간"
+      }
+    },
+    {
+      "id": "c1",
+      "src": "space-garden-1",
+      "area": "garden",
+      "order": 1,
+      "alt": {
+        "vi": "Bàn đá xanh giữa lá cây, nắng xuyên qua",
+        "en": "A green stone table among the leaves, sunlight filtering through",
+        "ko": "햇살이 스며드는 나뭇잎 사이 초록 돌 테이블"
+      }
+    },
+    {
+      "id": "c2",
+      "src": "space-garden-2",
+      "area": "garden",
+      "order": 2,
+      "alt": {
+        "vi": "Tượng Phật an yên giữa khu vườn",
+        "en": "A serene Buddha statue in the garden",
+        "ko": "정원 속 평온한 불상"
+      }
+    },
+    {
+      "id": "c3",
+      "src": "space-garden-3",
+      "area": "garden",
+      "order": 3,
+      "alt": {
+        "vi": "Khu ngồi ngoài trời dưới tán cây",
+        "en": "Outdoor seating under the trees",
+        "ko": "나무 아래 야외 좌석"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "ra-mat-sach-dzungyoko",
+      "title": {
+        "vi": "Buổi ra mắt sách Dzungyoko Art Book",
+        "en": "Dzungyoko Art Book launch",
+        "ko": "Dzungyoko 아트북 출간 기념회"
+      },
+      "description": {
+        "vi": "[MẪU] Ra mắt Dzungyoko Art Book tại The Fig Cafe. Thời gian và chương trình chi tiết sẽ cập nhật sau.",
+        "en": "Launch of the Dzungyoko Art Book at The Fig Cafe. Schedule and details coming soon.",
+        "ko": "더 피그 카페에서 열리는 Dzungyoko 아트북 출간 기념회. 일정과 세부 내용은 추후 안내됩니다."
+      },
+      "startDate": "2026-12-05",
+      "endDate": "2027-01-31",
+      "image": "event-dzungyoko"
+    }
+  ],
+  "chapters": {
+    "enter": {
+      "vi": "Bước vào",
+      "en": "Enter",
+      "ko": "들어서다"
+    },
+    "space": {
+      "vi": "Không gian",
+      "en": "Space",
+      "ko": "공간"
+    },
+    "experience": {
+      "vi": "Trải nghiệm",
+      "en": "Experience",
+      "ko": "경험"
+    },
+    "events": {
+      "vi": "Sự kiện",
+      "en": "Events",
+      "ko": "이벤트"
+    },
+    "visit": {
+      "vi": "Ghé quán",
+      "en": "Visit",
+      "ko": "방문"
+    }
+  }
+}

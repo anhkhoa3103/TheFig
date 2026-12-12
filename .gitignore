@@ -1,0 +1,16 @@
+# Phụ thuộc và file sinh ra khi build
+node_modules/
+**/build/
+**/.react-router/
+.vercel/
+
+# Biến môi trường, cấu hình máy riêng
+.env
+.env.*
+*.local
+
+# Rác hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

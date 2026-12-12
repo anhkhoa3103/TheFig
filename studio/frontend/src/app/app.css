@@ -1,0 +1,342 @@
+@import "tailwindcss";
+
+/* Mọi giá trị lấy từ CSS variables do theme.ts sinh ra (xem lib/theme.ts → themeToCss). */
+@theme inline {
+  --color-primary: var(--c-primary);
+  --color-primary-hover: var(--c-primary-hover);
+  --color-primary-soft: var(--c-primary-soft);
+  --color-on-primary: var(--c-on-primary);
+  --color-background: var(--c-background);
+  --color-surface: var(--c-surface);
+  --color-ink: var(--c-text);
+  --color-muted: var(--c-text-muted);
+  --color-accent: var(--c-accent);
+  --color-cinnabar: var(--c-cinnabar);
+  --color-line: var(--c-line);
+  --color-paper: var(--c-paper);
+
+  --font-heading: var(--f-heading);
+  --font-body: var(--f-body);
+
+  --radius-photo: var(--r-photo);
+  --radius-card: var(--r-card);
+  --radius-pill: var(--r-pill);
+
+  --ease-soft: var(--m-easing);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--c-background);
+    color: var(--c-text);
+    font-family: var(--f-body);
+    font-size: var(--t-body);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  @media (min-width: 768px) {
+    body {
+      font-size: var(--t-body-desktop);
+    }
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--f-heading);
+    font-weight: 400;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  h3 {
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  /* Tiếng Hàn: Noto Serif KR cho tiêu đề, Noto Sans KR cho thân bài; không ngắt giữa từ. */
+  :lang(ko) {
+    word-break: keep-all;
+  }
+  :root:lang(ko) {
+    --f-heading: "Lora", "Noto Serif KR", Georgia, serif;
+    --f-body: "Be Vietnam Pro", "Noto Sans KR", system-ui, sans-serif;
+  }
+  /* Viền focus theo màu chữ hiện tại: đủ tương phản trên cả nền kem lẫn nền tối. */
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--c-primary-soft);
+    color: var(--c-text);
+  }
+  dialog::backdrop {
+    background: color-mix(in srgb, var(--c-primary) 78%, transparent);
+  }
+}
+
+@layer components {
+  /* Lưới 12 cột, gutter theo token; lề ngang tối thiểu theo token. */
+  .container-soft {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: max(var(--s-edge), env(safe-area-inset-left));
+  }
+  @media (min-width: 768px) {
+    .container-soft {
+      padding-inline: 2.5rem;
+    }
+  }
+  .grid-12 {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--s-gutter);
+  }
+
+  .section {
+    padding-block: var(--s-section);
+  }
+  /* Section mở đầu một chương: khoảng trống rộng hơn. */
+  .chapter {
+    padding-top: var(--s-chapter);
+  }
+
+  /* Thang chữ (style guide mục 4). */
+  .t-display {
+    font-size: var(--t-display);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+  .t-h2 {
+    font-size: var(--t-h2);
+    font-weight: 400;
+    line-height: 1.15;
+  }
+  .t-h3 {
+    font-size: var(--t-h3);
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .t-quote {
+    font-family: var(--f-heading);
+    font-style: italic;
+    font-size: var(--t-quote);
+    line-height: 1.4;
+  }
+  /* Câu dẫn lớn (không nghiêng), cùng cỡ quote. */
+  .t-lead {
+    font-family: var(--f-heading);
+    font-size: var(--t-quote);
+    line-height: 1.3;
+  }
+  .t-label {
+    font-size: var(--t-label);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+  }
+  .measure {
+    max-width: 60ch;
+  }
+
+  .cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+
+  /* Nhãn mở chương: chữ nhỏ in hoa giãn rộng, màu nâu gỗ, vạch ngắn đỏ son phía trước. */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--f-body);
+    font-size: var(--t-eyebrow);
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--c-text-muted);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 1.5rem;
+    height: 1px;
+    background: var(--c-cinnabar);
+    flex-shrink: 0;
+  }
+  :lang(ko) .eyebrow {
+    letter-spacing: 0.08em;
+  }
+  /* Trên nền tối: chữ fig-100, vạch ánh vàng đèn. */
+  .eyebrow-on-dark {
+    color: var(--c-primary-soft);
+  }
+  .eyebrow-on-dark::before {
+    background: var(--c-accent);
+  }
+  /* Nhãn phụ (không phải mở chương): như eyebrow nhưng không có vạch đỏ son. */
+  .eyebrow-plain::before {
+    display: none;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 14px 28px;
+    border-radius: var(--r-pill);
+    font-size: var(--t-label);
+    font-weight: 500;
+    line-height: 1.3;
+    transition:
+      background-color var(--m-ui) var(--m-easing),
+      color var(--m-ui) var(--m-easing),
+      border-color var(--m-ui) var(--m-easing);
+  }
+  /* Nút chính: nền fig-900, chữ cream-50; hover fig-700. */
+  .btn-primary {
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+  .btn-primary:hover {
+    background: var(--c-primary-hover);
+  }
+  /* Nút phụ: viền 1px fig-900, nền trong suốt; hover nền fig-100. */
+  .btn-secondary {
+    border: 1px solid var(--c-primary);
+    color: var(--c-primary);
+    background: transparent;
+  }
+  .btn-secondary:hover {
+    background: var(--c-primary-soft);
+  }
+  /* Trên nền tối (Hero): nút chính nền kem, nút phụ viền kem. */
+  .btn-light {
+    background: var(--c-on-primary);
+    color: var(--c-primary);
+  }
+  .btn-light:hover {
+    background: var(--c-primary-soft);
+  }
+  .btn-ghost {
+    border: 1px solid color-mix(in srgb, var(--c-on-primary) 70%, transparent);
+    color: var(--c-on-primary);
+  }
+  .btn-ghost:hover {
+    background: color-mix(in srgb, var(--c-on-primary) 12%, transparent);
+  }
+
+  /* Link: gạch chân mảnh, offset 4px; hover gạch chân dày lên. */
+  .link {
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+    transition:
+      text-decoration-thickness var(--m-ui) var(--m-easing),
+      text-decoration-color var(--m-ui) var(--m-easing);
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+    text-decoration-color: currentColor;
+  }
+
+  .hairline {
+    border-color: var(--c-line);
+  }
+
+  /* Đường phân cách giữa các chương: lá nhỏ giữa hai đường kẻ mảnh. */
+  .leaf-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--c-text-muted);
+  }
+  .leaf-divider::before,
+  .leaf-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--c-line);
+  }
+
+  /* Lớp hạt film phủ toàn trang; tắt bằng theme.grain. */
+  .film-grain {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    pointer-events: none;
+    opacity: var(--grain-opacity);
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Ảnh hiện dần khi cuộn tới. Chỉ ẩn khi JS đã chạy (class .js do script inline gắn). */
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, var(--m-reveal-distance), 0);
+    transition:
+      opacity var(--m-reveal) var(--m-easing),
+      transform var(--m-reveal) var(--m-easing);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  /* Phòng khi JS lỗi: sau 4 giây vẫn hiện nội dung. */
+  .js:not(.hydrated) [data-reveal] {
+    animation: reveal-fallback 1ms 4s forwards;
+  }
+
+  /* Hiện dần khi đổi tab (animation chạy lại mỗi khi panel thôi bị ẩn). */
+  .tab-fade {
+    animation: tab-fade var(--m-fade) var(--m-easing);
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes reveal-fallback {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes tab-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Giảm chuyển động: bỏ dịch chuyển và parallax, chỉ giữ opacity, thời lượng ngắn. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: var(--m-reduced) !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--m-reduced) !important;
+  }
+  .js [data-reveal] {
+    transform: none;
+    transition: opacity var(--m-reduced) linear;
+  }
+}
