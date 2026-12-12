@@ -89,24 +89,7 @@ export function Menu({ target }: { target: MenuTarget | null }) {
         <SectionHeading id="menu-title" title={ui.menu.title} />
         {cafe.menuBook && hasBook && <MenuBook book={cafe.menuBook} categories={categories} target={target} />}
 
-        {categories.length > 0 && (
-          <details open={!hasBook} className="group mx-auto mt-12 max-w-5xl rounded-card border border-line bg-surface">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-medium md:px-7">
-              {ui.menu.book.textVersion}
-              <span aria-hidden="true" className="text-muted group-open:hidden">
-                +
-              </span>
-              <span aria-hidden="true" className="hidden text-muted group-open:inline">
-                −
-              </span>
-            </summary>
-            <div className="grid gap-x-12 gap-y-10 border-t border-line px-5 py-8 md:grid-cols-2 md:px-7">
-              {categories.map((c) => (
-                <TextCategory key={c.id} category={c} />
-              ))}
-            </div>
-          </details>
-        )}
+        {categories.length > 0 && <TextMenu categories={categories} defaultOpen={!hasBook} />}
 
         <div className="mx-auto mt-10 flex max-w-5xl flex-col items-start gap-5 border-t border-line pt-8 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-wrap gap-3">
@@ -759,6 +742,57 @@ function Strip({
 }
 
 /** Menu dạng chữ: đọc dễ trên điện thoại, cho trình đọc màn hình và Google. */
+/**
+ * Menu dạng chữ (thu/mở). Danh sách dài nên trên điện thoại: thanh tiêu đề dính ở đầu màn hình khi đang mở
+ * (bấm để thu gọn bất cứ lúc nào), cuối danh sách có nút thu gọn; thu gọn xong cuộn về lại đầu menu chữ.
+ */
+function TextMenu({ categories, defaultOpen }: { categories: MenuCategory[]; defaultOpen: boolean }) {
+  const { ui } = usePage();
+  const ref = useRef<HTMLDetailsElement>(null);
+  const onToggle = () => {
+    const el = ref.current;
+    if (!el || el.open) return;
+    // Đóng khi đầu khối đã khuất (dưới thanh đầu trang): phần dưới co lại, đưa người dùng về đầu khối thay vì
+    // trôi xuống section sau. scrollIntoView tính cả scroll-padding-top (chừa chỗ cho thanh đầu trang).
+    const headerBottom = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    if (el.getBoundingClientRect().top < headerBottom) el.scrollIntoView({ block: "start" });
+  };
+  return (
+    <details
+      ref={ref}
+      open={defaultOpen}
+      onToggle={onToggle}
+      className="group mx-auto mt-12 max-w-5xl rounded-card border border-line bg-surface"
+    >
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-card bg-surface px-5 py-4 font-medium group-open:max-md:sticky group-open:max-md:top-16 group-open:max-md:z-10 group-open:max-md:rounded-b-none group-open:max-md:border-b group-open:max-md:border-line md:px-7">
+        {ui.menu.book.textVersion}
+        <span aria-hidden="true" className="text-muted group-open:hidden">
+          +
+        </span>
+        <span aria-hidden="true" className="hidden items-center gap-2 text-sm text-muted group-open:inline-flex">
+          <span className="md:hidden">{ui.menu.book.collapse}</span>−
+        </span>
+      </summary>
+      <div className="grid gap-x-12 gap-y-10 border-t border-line px-5 py-8 md:grid-cols-2 md:px-7">
+        {categories.map((c) => (
+          <TextCategory key={c.id} category={c} />
+        ))}
+      </div>
+      <div className="border-t border-line px-5 py-4 md:hidden">
+        <button
+          type="button"
+          onClick={() => {
+            if (ref.current) ref.current.open = false;
+          }}
+          className="btn btn-secondary w-full"
+        >
+          {ui.menu.book.collapse} −
+        </button>
+      </div>
+    </details>
+  );
+}
+
 function TextCategory({ category }: { category: MenuCategory }) {
   const { ui, tr } = usePage();
   const shared = uniformPrice(category.items);

@@ -138,3 +138,5 @@ Thông tin đã xác minh và giữ nguyên: tên quán, địa chỉ, giờ m�
 
 - Quán không bán trên GrabFood/ShopeeFood: đã xoá `grabFoodUrl`, `shopeeFoodUrl` khỏi `data.json` (hai nút tự ẩn; trường vẫn giữ trong `types.ts` cho quán khác).
 - Quán không dùng Zalo: đã xoá `zalo` khỏi `data.json` (trường thành tuỳ chọn). Nút Zalo ở thanh liên hệ và phần Ghé quán tự ẩn; form giữ chỗ khi gửi xong hiện nút "Gọi cho quán" thay cho "Nhắn Zalo cho quán".
+- Điện thoại: hiệu ứng hiện dần khi cuộn chỉ còn mờ dần (không dịch 16px), vì khi đang lướt phần dịch lên trông như ảnh bị kéo. Máy tính giữ nguyên theo style guide.
+- Menu dạng chữ (`TextMenu` trong `Menu.tsx`): trên điện thoại khi mở, thanh tiêu đề dính dưới thanh đầu trang và hiện "Thu gọn"; cuối danh sách có nút "Thu gọn"; thu gọn khi đầu khối đã khuất thì cuộn về lại đầu khối.

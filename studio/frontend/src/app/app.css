@@ -292,6 +292,14 @@
     opacity: 1;
     transform: none;
   }
+  /* Điện thoại: chỉ hiện mờ dần, không dịch lên (khi đang lướt, phần dịch trông như ảnh bị kéo theo). */
+  @media (max-width: 767px) {
+    .js [data-reveal] {
+      transform: none;
+      transition: opacity var(--m-reveal) var(--m-easing);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+  }
   /* Phòng khi JS lỗi: sau 4 giây vẫn hiện nội dung. */
   .js:not(.hydrated) [data-reveal] {
     animation: reveal-fallback 1ms 4s forwards;
